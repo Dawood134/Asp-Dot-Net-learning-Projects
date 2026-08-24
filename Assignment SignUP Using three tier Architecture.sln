@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assignment SignUP Using three tier Architecture", "Assignment SignUP Using three tier Architecture.csproj", "{178C8782-8972-4DAE-A32D-AB380333288C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BusinessLayerWebForm", "..\BusinessLayerWebForm\BusinessLayerWebForm.csproj", "{30114897-1A19-43FD-BF58-1D400F4EFDBE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataAccessLayerWebForm", "..\DataAccessLayerWebForm\DataAccessLayerWebForm.csproj", "{3CE21429-0237-481E-A04C-A7A059C86110}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{178C8782-8972-4DAE-A32D-AB380333288C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{178C8782-8972-4DAE-A32D-AB380333288C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{178C8782-8972-4DAE-A32D-AB380333288C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{178C8782-8972-4DAE-A32D-AB380333288C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{30114897-1A19-43FD-BF58-1D400F4EFDBE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{30114897-1A19-43FD-BF58-1D400F4EFDBE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{30114897-1A19-43FD-BF58-1D400F4EFDBE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{30114897-1A19-43FD-BF58-1D400F4EFDBE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3CE21429-0237-481E-A04C-A7A059C86110}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3CE21429-0237-481E-A04C-A7A059C86110}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3CE21429-0237-481E-A04C-A7A059C86110}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3CE21429-0237-481E-A04C-A7A059C86110}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E57CCCB6-8A7D-484F-87BB-747D42C85C6B}
+	EndGlobalSection
+EndGlobal
